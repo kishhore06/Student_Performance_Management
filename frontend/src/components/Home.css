@@ -1,0 +1,48 @@
+.hb{
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    margin-top: 40px;
+}
+.hbody{
+    width: 600px;
+}
+.htop img{
+    width: 150px;
+}
+.htop h3{
+    color: rgb(11, 65, 65);
+}
+
+.hcontent h2{
+    font-size: 30px;
+    color: cornflowerblue;
+}
+
+.hcontent p{
+    font-size: 15px;
+    color: rgb(85, 87, 87);
+}
+
+.hbottom{
+    margin-top: 40px;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.hbottom button{
+    width: 170px;
+    height: 35px;
+    border-radius: 5px;
+    background: linear-gradient(90deg,rgb(91, 30, 148),blue);
+    color: white;
+    padding: 3px;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+.hbottom button:hover{
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.5);
+}

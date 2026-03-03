@@ -1,0 +1,47 @@
+.sbb{
+    display: flex;
+    justify-content: center;
+    margin-top: 50px;
+}
+
+.sbbody{
+    background: linear-gradient(90deg,black,rgb(49, 46, 46));
+    color: white;
+    width: 300px;
+    height: 470px;
+}
+
+.sbbody h2{
+    text-align: center;
+}
+
+.sbbcontent{
+    margin-top: 30px;
+    margin-left: 20px;
+}
+
+
+.sbbcontent span{
+    color: wheat;
+}
+
+.sbbottom{
+    margin-top: 25px;
+    display: flex;
+    justify-content: center;
+}
+
+.sbbottom button{
+    width: 80px;
+    height: 28px;
+    border-radius: 5px;
+    font-size: 15px;
+    background: linear-gradient(90deg,red,orange);
+    color: white;
+    font-weight: bold;
+}
+
+.sbbottom button:hover{
+    transform: translateY(-3px);
+    box-shadow: 0px 8px 20px rgba(252, 247, 247, 0.5);
+}

@@ -1,0 +1,79 @@
+.body{
+    background-color: white;
+}
+
+.top{
+    display: flex;
+    flex-direction: column;
+    margin-left: 250px;
+}
+.image img{
+    margin-top: 40px;
+    width: 100px;
+    margin-left: 380px;
+}
+
+.topheading{
+    margin-top: 20px;
+    text-align: center;
+    margin-right: 250px;
+    font-size: 30px;
+    color: rgb(26, 111, 168);
+}
+
+.toppara{
+    margin-left: 20px;
+    font-size: 20px;
+    font-family: 'Times New Roman', Times, serif;
+    color: rgb(49, 48, 48);
+}
+
+
+
+.bottom{
+    margin-top: 20px;
+    display: flex;
+    gap: 50px;
+    width: 600px;
+    margin-left: 400px;
+    height: 275px;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 20px;
+}
+
+.teacher{
+    border: 1px solid rgb(182, 178, 178);
+    border-radius: 20px;
+    text-align: center;
+}
+.student{
+    border: 1px solid rgb(182, 178, 178);
+    border-radius: 20px;
+    text-align: center;
+}
+.teacher img{
+    width: 100px;
+}
+.student img{
+    width: 100px;
+}
+
+.teacher:hover{
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.5);
+}
+
+.student:hover{
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.5);
+}
+.teacher p{
+    padding: 5px;
+    color: rgb(48, 47, 47);
+    font-size: 18px;
+}
+.student p{
+    padding: 2px;
+    color: rgb(68, 67, 66);
+    font-size: 18px;
+}

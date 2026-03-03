@@ -1,0 +1,151 @@
+.sdb{
+    display: flex;
+    margin-left: 200px;
+    margin-top: 20px;
+}
+.sdbody{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.sdimage{
+    display: flex;
+    gap: 10px;
+}
+
+.sdimage img{
+    width: 30px;
+    height: 30px;
+}
+
+.sdimage p{
+    margin-top: 3px;
+    font-weight: 500px;
+}
+
+.sdinput{
+    margin-top: 0px;
+}
+.sdinput p{
+    
+    color: rgb(44, 44, 40);
+    margin-bottom: 10px;
+}
+.sdinput input{
+    width: 1000px;
+    height: 30px;
+    border-radius: 5px;
+    border: 1px solid rgb(59, 31, 59);
+    padding-left: 15px;
+    font-size: 15px;
+}
+
+.sdcontent{
+    margin-top: 10px;
+    display: flex;
+    flex-direction: column;
+}
+
+.sdcimage{
+    display: flex;
+    gap: 10px;
+}
+
+.sdcimage img{
+    width: 50px;
+    height: 50px;
+}
+
+.sdcimage h2{
+    margin-top: 3px;
+    color: blueviolet;
+}
+
+.sdmark{
+    display: flex;
+    gap: 20px;
+}
+
+.tmark{
+    display: flex;
+    flex-direction: column;
+}
+.tmark h4{
+    margin-bottom: 5px;
+}
+.tmark input{
+    width: 200px;
+    height: 30px;
+    font-size: 15px;
+}
+.emark{
+    display: flex;
+    flex-direction: column;
+}
+.emark h4{
+    margin-bottom: 5px;
+}
+.emark input{
+    width: 200px;
+    height: 30px;
+    font-size: 15px;
+}
+.mmark{
+    display: flex;
+    flex-direction: column;
+}
+.mmark h4{
+    margin-bottom: 5px;
+}
+.mmark input{
+    width: 200px;
+    height: 30px;
+    font-size: 15px;
+}
+.smark{
+    display: flex;
+    flex-direction: column;
+}
+.smark h4{
+    margin-bottom: 5px;
+}
+.smark input{
+    width: 200px;
+    height: 30px;
+    font-size: 15px;
+}
+.cmark{
+    display: flex;
+    flex-direction: column;
+}
+.cmark h4{
+    margin-bottom: 5px;
+}
+.cmark input{
+    width: 200px;
+    height: 30px;
+    font-size: 15px;
+}
+
+.sdbottom{
+    display: flex;
+    gap: 20px;
+    margin-top: 10px;
+    justify-content: center;
+}
+
+.sdbottom button{
+    width: 215px;
+    height: 30px;
+    background: linear-gradient(90deg,rgb(91, 30, 148),blue);
+    color: white;
+    font-size: 17px;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+.sdbottom button:hover{
+    transform: translateY(-3px);
+    box-shadow: 0px 8px 20px rgba(0,0,0,0.5);
+}

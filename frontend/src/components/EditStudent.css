@@ -1,0 +1,89 @@
+.esb{
+    display: flex;
+    justify-content: center;
+}
+.estop{
+    text-align: center;
+}
+.esbody{
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    border: 1px solid black;
+    border-radius: 5px;
+    width: 500px;
+    height: 600px;
+    background: linear-gradient(90deg,black,rgb(34, 33, 33));
+    color: white;
+}
+
+.escontent{
+    margin-left: 30px;
+    display: flex;
+    flex-direction: column;
+}
+
+.nreg{
+    display: flex;
+    gap: 30px;
+}
+.nname{
+    display: flex;
+    gap: 30px;
+}
+.nemail{
+    display: flex;
+    gap: 30px;
+}
+.npass{
+    display: flex;
+    gap: 30px;
+}
+.ntmark{
+    display: flex;
+    gap: 30px;
+}
+.nemark{
+    display: flex;
+    gap: 30px;
+}
+.nmmark{
+    display: flex;
+    gap: 30px;
+}
+.nsmark{
+    display: flex;
+    gap: 30px;
+}
+.ncmark{
+    display: flex;
+    gap: 30px;
+}
+
+.escontent p{
+    width: 200px;
+}
+
+.escontent input{
+    border-radius: 5px;
+    width: 200px;
+    height: 30px;
+    margin-top: 10px;
+    padding-left: 5px;
+}
+
+.sebottom{
+    display: flex;
+    justify-content: center;
+    margin-top: 10px;
+}
+
+.sebottom button{
+    width: 70px;
+    height: 30px;
+    font-size: 15px;
+    border-radius: 5px;
+    font-weight: bold;
+    background-color: green;
+    color: white;
+}

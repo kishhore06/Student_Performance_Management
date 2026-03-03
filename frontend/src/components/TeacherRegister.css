@@ -1,0 +1,62 @@
+.tbody{
+    display: flex;
+    justify-content: center;
+}
+.trbody{
+    border: 1px solid rgb(182, 178, 178);
+    border-radius: 10px;
+    width: 400px;
+    height: 650px;
+    text-align: center;
+}
+
+.trtop img{
+    width: 80px;
+    margin-top: 10px;
+    height: 80px;
+}
+.trtop h2{
+    font-size: 25px;
+    margin-top: 5px;
+    margin-bottom: 0px;
+}
+.trtop p{
+    margin-top: 5px;
+    font-size: 14px;
+}
+
+.trcontent{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    text-align: center;
+}
+.trcontent input{
+    width: 350px;
+    height: 30px;
+    background-color: rgb(234, 235, 236);
+    margin-left: 20px;
+    border: 1px solid rgb(182, 178, 178);
+    border-radius: 5px;
+}
+
+.trcontent button{
+    width: 350px;
+    height: 30px;
+    margin-left: 20px;
+    border: 1px solid rgb(182, 178, 178);
+    border-radius: 5px;
+    background: linear-gradient(90deg,red,orange);
+}
+
+.trcontent p{
+    margin-top: 0px;
+}
+.trcontent span{
+    color: rgb(105, 42, 105);
+}
+
+.trcontent button:hover{
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.5);
+}

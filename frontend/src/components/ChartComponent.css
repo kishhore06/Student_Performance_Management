@@ -1,0 +1,28 @@
+.bbody{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+}
+
+.head{
+    text-align: center;
+}
+.ccchart{
+    width: 600px;
+}
+
+.ccbutton button{
+    background: linear-gradient(90deg,red,orange);
+    color: white;
+    font-weight: bold;
+    width: 250px;
+    height: 35px;
+    border-radius: 5px;
+    font-size: 15px;
+}
+
+.ccbutton button:hover{
+    transform: translateY(-3px);
+    box-shadow: 0px 8px 20px rgba(0,0,0,0.5);
+}
